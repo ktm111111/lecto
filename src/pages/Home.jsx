@@ -1,6 +1,8 @@
 import React from 'react';
+import { Link } from 'react-router-dom'; // Импортируем Link
 
-const Home = ({ setCurrentPage }) => {
+// Убираем setCurrentPage из пропсов
+const Home = () => {
   return (
     <div className="home-page">
       <section className="hero-section">
@@ -11,9 +13,12 @@ const Home = ({ setCurrentPage }) => {
           <h1 className="hero-title">
             Наши лекторы — признанные специалисты в своих областях, готовые делиться опытом и знаниями.
           </h1>
-          <button className="btn-link" onClick={() => setCurrentPage('lecturers')}>
+          
+          {/* Заменяем button на Link */}
+          <Link to="/lecturers" className="btn-link" style={{ textDecoration: 'none' }}>
             НАЙТИ ЛЕКТОРА
-          </button>
+          </Link>
+          
         </div>
       </section>
 
@@ -25,7 +30,6 @@ const Home = ({ setCurrentPage }) => {
           бронирования и организации лекций, помогая находить экспертов, которые не просто
           делятся знаниями, но и вдохновляют аудиторию.
         </p>
-        {/* текст */}
         <p className="about-text">
           Мы верим, что качественное образование и обмен опытом — это ключ к развитию 
           как отдельных специалистов, так и целых организаций. На нашей платформе вы найдете 

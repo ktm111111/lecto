@@ -319,6 +319,63 @@ body {
   transform: translateY(1px);
 }
 
+.booking-page {
+  max-width: 680px;
+  margin: 0 auto;
+}
+
+.booking-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: clamp(16px, 4vw, 40px);
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.booking-card .section-title,
+.booking-card p {
+  margin-top: 0;
+}
+
+.booking-form {
+  display: grid;
+  gap: 16px;
+}
+
+.booking-form p {
+  margin-bottom: 0;
+}
+
+.lecturers-filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 16px;
+}
+
+.booking-form label,
+.lecturers-filters label {
+  display: grid;
+  gap: 6px;
+  font-weight: 600;
+}
+
+.booking-form :is(input, select, textarea),
+.lecturers-filters :is(input, select) {
+  width: 100%;
+  min-width: 0;
+  padding: 10px 12px;
+  border: 1px solid #9ca3af;
+  border-radius: 8px;
+  background: #fff;
+  color: #333;
+  font: inherit;
+  font-weight: 400;
+}
+
+.booking-form textarea {
+  resize: vertical;
+}
+
 /* --- ФУТЕР --- */
 .footer {
   text-align: center; padding: 1rem; color: #777;
